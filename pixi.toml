@@ -1,0 +1,15 @@
+[workspace]
+authors = ["huziy <guziy.sasha@gmail.com>"]
+channels = ["conda-forge"]
+name = "hvplot-table-index-issue"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+python = "3.14.*"
+jupyter = ">=1.1.1,<2"
+hvplot = ">=0.12.2,<0.13"
+pandas = ">=3.0.3,<4"
+holoviews = ">=1.23.0,<2"
